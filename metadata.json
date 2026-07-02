@@ -1,0 +1,6 @@
+{
+  "name": "propertyoncall.in",
+  "description": "Secure property listing exchange with multiple roles, automated WhatsApp summaries, Truecaller checking notes, and custom UPI QR payment integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

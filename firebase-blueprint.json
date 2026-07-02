@@ -1,0 +1,66 @@
+{
+  "entities": {
+    "Property": {
+      "title": "Property",
+      "description": "A property listed for sale or rent",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "type": { "type": "string" },
+        "purpose": { "type": "string" },
+        "price": { "type": "number" },
+        "description": { "type": "string" },
+        "areaSqFtGaj": { "type": "string" },
+        "facilities": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "photos": { "type": "array" },
+        "city": { "type": "string" },
+        "state": { "type": "string" },
+        "landmark": { "type": "string" },
+        "coordinates": { "type": "object" },
+        "contactPhone": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "ownerName": { "type": "string" },
+        "flatPlotShopNo": { "type": "string" },
+        "postedBy": { "type": "object" },
+        "videoUrl": { "type": "string" },
+        "videoVerified": { "type": "boolean" },
+        "videoVerifiedBy": { "type": "string" }
+      },
+      "required": ["id", "title", "type", "purpose", "price", "city", "state", "landmark"]
+    },
+    "User": {
+      "title": "User",
+      "description": "A platform user profile including roles and credentials",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "role": { "type": "string" },
+        "points": { "type": "number" },
+        "status": { "type": "string" },
+        "password": { "type": "string" },
+        "notifications": { "type": "array" },
+        "staffPerformance": { "type": "object" },
+        "staffWarningsCount": { "type": "number" },
+        "subscription": { "type": "object" },
+        "unlockedWithSubscription": { "type": "array" }
+      },
+      "required": ["id", "name", "email", "phone", "role", "status"]
+    }
+  },
+  "firestore": {
+    "/properties/{propertyId}": {
+      "schema": "Property",
+      "description": "Collection of all listed properties on the platform"
+    },
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Collection of all registered platform users"
+    }
+  }
+}
